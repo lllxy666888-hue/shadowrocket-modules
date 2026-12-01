@@ -1,0 +1,8 @@
+#!name=滴滴广告补漏
+#!desc=封杀滴滴广告系统 as.xiaojukeji.com 与运营素材站 dpubstatic.udache.com，配合已装的滴滴去广告模块使用；纯规则、无脚本、不需要解密
+#!author=Muse (for 刘炫阳)
+#!date=2026-12-01
+
+[Rule]
+DOMAIN-SUFFIX,as.xiaojukeji.com,REJECT
+DOMAIN-SUFFIX,dpubstatic.udache.com,REJECT
