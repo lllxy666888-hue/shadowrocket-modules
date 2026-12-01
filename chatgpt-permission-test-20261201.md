@@ -1,2 +1,2 @@
 # Permission test
-Version 1.
+Version 2: update verified.
