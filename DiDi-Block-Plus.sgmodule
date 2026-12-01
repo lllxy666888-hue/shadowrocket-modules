@@ -1,7 +1,12 @@
 #!name=滴滴广告补漏
-#!desc=封杀滴滴广告系统 as.xiaojukeji.com 与运营素材站 dpubstatic.udache.com，配合已装的滴滴去广告模块使用；纯规则、无脚本、不需要解密
+#!desc=需配合可莉「滴滴出行去广告」模块一同启用：封杀其未覆盖的滴滴广告系统 as.xiaojukeji.com 与运营素材站 dpubstatic.udache.com。纯规则、无脚本、不需要 HTTPS 解密。详细说明见仓库 README。
 #!author=Muse
 #!date=2026-12-01
+
+# 使用说明：本模块是补漏模块，不能替代主模块。
+# 请先安装并启用 可莉（luestr）「滴滴出行去广告」模块，再启用本模块。
+# 依据：2026-12-01 Shadowrocket 日志实测，主模块已拦截 adtrack、hd、ct 等广告接口，
+# 但 as.xiaojukeji.com 与 dpubstatic.udache.com 仍被直连放行，广告由此漏入。
 
 [Rule]
 DOMAIN-SUFFIX,as.xiaojukeji.com,REJECT
